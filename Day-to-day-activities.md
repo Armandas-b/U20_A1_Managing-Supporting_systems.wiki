@@ -136,7 +136,27 @@ as possible
       - Ensuring software licenses are up-to-date: IT support personnel must ensure that software licenses are up-to-date to ensure that the organization is not at risk of legal action due to non-compliance.
 
 8. Drive management
-    * IT support personnel must manage drives by creating disk images and mapping drives to ensure that users have access to the resources they need.
+    * Drive management refers to the process of managing the storage devices in a computer system, including creating and managing disk images, mapping drives, and allocating storage space. IT support personnel are responsible for ensuring that users have access to the resources they need by managing drives effectively.
+   
+      - Creating disk images involves copying the contents of a hard disk or other storage device and saving it as a single file, which can then be used to restore the system in the event of data loss or other issues. Disk images can also be used to deploy new systems or to create standardized configurations for multiple computers.
+
+      - Mapping drives involves assigning a drive letter or path to a specific storage device or network share, allowing users to access the resources stored on that device or share. Drive mapping can be done manually or through the use of scripts or group policies.
+
+      - Allocating storage space involves determining how much storage space is available on a given drive, monitoring usage, and reallocating space as necessary to ensure that all users have access to the resources they need.
 
 9. Network management
     * This involves managing protocols and IP addresses to ensure that the network is functioning correctly, and users can access the resources they need.
+
+      - Protocols are sets of rules and procedures that govern the way data is transmitted over a network. Network administrators must manage protocols to ensure that data is transmitted reliably and securely, and to optimize network performance.
+
+      - IP addresses are unique identifiers that are assigned to devices on a network, allowing them to communicate with each other. Network administrators must manage IP addresses to ensure that each device has a unique address and that there are no conflicts or errors that could disrupt network communication.
+
+      - Other aspects of network management include monitoring network traffic and performance, troubleshooting network issues, configuring network devices such as routers and switches, and implementing security measures to protect against unauthorized access and other threats.
+
+        - Monitoring network traffic and performance is an essential aspect of network management. Network administrators use tools such as network analyzers and performance monitors to keep track of network traffic, identify potential bottlenecks or performance issues, and ensure that network resources are being used efficiently. They also monitor network usage to detect and prevent unauthorized access, data leaks, and other security threats.
+
+        - Troubleshooting network issues is another key aspect of network management. Network administrators must be skilled at identifying the root cause of network problems, such as slow performance, dropped connections, or network downtime. They use diagnostic tools and techniques to isolate and fix network issues, working closely with users and other IT support staff to ensure that issues are resolved quickly and effectively.
+
+        - Configuring network devices such as routers and switches is also an important aspect of network management. Network administrators are responsible for setting up and maintaining the network infrastructure, including configuring devices to ensure that they are operating correctly and securely. This includes configuring routing tables, setting up VLANs, and configuring access controls to prevent unauthorized access.
+
+        - Implementing security measures to protect against unauthorized access and other threats is another critical aspect of network management. Network administrators must ensure that the network is secure, implementing firewalls, intrusion detection and prevention systems, and other security measures to protect against cyberattacks and other threats. They must also monitor the network for security breaches, responding quickly to any incidents and taking steps to prevent future attacks.
