@@ -1,4 +1,4 @@
-## Day-to-Day System Management Activities
+# Day-to-Day System Management Activities
 
 1. Configuring systems to support users and applications and secure the system:
    - Setting up hardware components, such as servers, workstations, and peripherals
@@ -144,7 +144,7 @@ as possible
 
       - Allocating storage space involves determining how much storage space is available on a given drive, monitoring usage, and reallocating space as necessary to ensure that all users have access to the resources they need.
 
-9. Network management
+## 9. Network management
     * This involves managing protocols and IP addresses to ensure that the network is functioning correctly, and users can access the resources they need.
 
       - Protocols are sets of rules and procedures that govern the way data is transmitted over a network. Network administrators must manage protocols to ensure that data is transmitted reliably and securely, and to optimize network performance.
