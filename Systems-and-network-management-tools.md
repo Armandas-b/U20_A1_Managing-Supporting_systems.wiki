@@ -1,6 +1,6 @@
 ## Variety of systems that may be managed
 
-### Servers and Virtual PCs# Servers and Virtual PCs
+### Servers and Virtual PCs
 
 These systems are the backbone of an organization's IT infrastructure and host critical business applications and data. Network managers must ensure that servers and virtual PCs are properly configured, maintained, and updated to ensure reliable performance and security.
 
